@@ -1,0 +1,6 @@
+# Biblioteca compartilhada gerada localmente
+calculadora.so
+
+# Cache do Python
+__pycache__/
+*.py[cod]
